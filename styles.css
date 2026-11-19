@@ -291,19 +291,6 @@ h1, h2, h3 {
   text-transform: none;
   animation: asomar 0.6s var(--sale) 0.12s both;
 }
-.hero .placa::before {
-  content: "";
-  width: 2.6rem;
-  height: 1px;
-  background: currentColor;
-  opacity: 0.7;
-  transform-origin: left;
-  animation: trazo 0.8s var(--sale) both;
-}
-@keyframes trazo {
-  from { transform: scaleX(0); }
-}
-
 .presentacion h1 {
   grid-column: 1 / -1;
   grid-row: 2;
