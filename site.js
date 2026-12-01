@@ -168,8 +168,9 @@
       if (!duracion || !isFinite(video.duration)) return;
       var s = Math.round(video.duration);
       var texto = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+      var etiqueta = play.getAttribute("data-etiqueta") || "Reproducir el recap del encuentro";
       duracion.textContent = texto;
-      play.setAttribute("aria-label", "Reproducir el recap del encuentro, " + texto);
+      play.setAttribute("aria-label", etiqueta + ", " + texto);
     }
     if (video.readyState >= 1) medir();
     else video.addEventListener("loadedmetadata", medir);

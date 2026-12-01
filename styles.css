@@ -793,6 +793,9 @@ a.pista:hover { border-color: rgba(28, 27, 24, 0.28); }
   align-items: start;
   margin-top: 1.5rem;
 }
+.recuerdo-clips {
+  grid-template-columns: minmax(140px, 180px) minmax(140px, 180px) minmax(0, 1fr);
+}
 .reel { margin: 0; }
 .reel video {
   display: block;
@@ -1247,6 +1250,11 @@ textarea { min-height: 120px; resize: vertical; }
   .buscar { position: static; transform: none; margin: 0.25rem 0.2rem 0.15rem; text-align: center; }
   .bar nav .sub { position: static; min-width: 0; border: 0; background: transparent; padding: 0 0 0.3rem 0.6rem; }
   .recuerdo { grid-template-columns: 1fr; }
+  .recuerdo.recuerdo-clips {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .recuerdo.recuerdo-clips .reel { max-width: none; }
+  .recuerdo.recuerdo-clips .tira { grid-column: 1 / -1; }
   .reel { max-width: 200px; }
   .hito { grid-template-columns: 1fr; }
   .hito .afiche { max-width: 320px; }
@@ -1434,6 +1442,7 @@ textarea { min-height: 120px; resize: vertical; }
 }
 .proponer p { margin: 0; color: var(--muted); }
 .pasado { margin-top: clamp(2.5rem, 6vw, 4rem); }
+.agenda-page > .pasado:first-child { margin-top: 0; }
 
 @media (max-width: 700px) {
   .tarjetas { grid-template-columns: 1fr; }
@@ -1919,6 +1928,7 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   padding-top: clamp(1.6rem, 3vw, 2.2rem);
   border-top: 3px solid var(--crema);
 }
+.ev-cabeza + .ev-archivo { margin-top: clamp(1.5rem, 3vw, 2.4rem); }
 .ev-archivo-cabeza { display: grid; gap: 0.5rem; margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
 .ev-archivo-cabeza h3 {
   margin: 0;
@@ -2028,11 +2038,44 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
 
 .ev-ficha-pie {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.4rem;
   justify-content: flex-start;
   margin-top: clamp(1rem, 2vw, 1.4rem);
   padding-top: 0.4rem;
   border-top: 1px solid var(--line);
 }
+.ev-ficha .ev-texto a { color: var(--sand); font-weight: 600; }
+
+/* Cursor Meetup: dos fotos y dos clips, en la misma ficha que el resto. */
+.ev-galeria-clips {
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "principal principal"
+    "catering catering"
+    "clip1 clip2";
+}
+.ev-galeria-clips .ev-foto-principal { grid-area: principal; aspect-ratio: 16 / 10; }
+.ev-galeria-clips .ev-foto-catering { grid-area: catering; aspect-ratio: 16 / 10; }
+.ev-galeria-clips .ev-clip-1 { grid-area: clip1; }
+.ev-galeria-clips .ev-clip-2 { grid-area: clip2; }
+.ev-galeria-clips .ev-recap {
+  justify-self: stretch;
+  align-self: start;
+  width: auto;
+  min-width: 0;
+  margin: 0;
+}
+.ev-galeria-clips .ev-foto-principal img { object-position: center 42%; }
+.ev-galeria-clips .ev-foto-catering img { object-position: center 70%; }
+.ev-galeria-clips .ev-recap figcaption {
+  gap: 0.4rem;
+  padding: 0.5rem 0.2rem 0.55rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+.ev-galeria-clips .recap-rotulo { font-size: 1.05rem; }
+.ev-galeria-clips .recap-disco { width: 3.4rem; height: 3.4rem; }
 
 /* Ficha del hackathon: el afiche sobre su propio paño */
 .ev-hack { display: grid; }
@@ -2182,8 +2225,31 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   .ev-foto-charla,
   .ev-foto-mesa { aspect-ratio: auto; }
   .ev-recap { justify-self: stretch; align-self: start; width: auto; margin: 0; }
+  .ev-galeria.ev-galeria-clips {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    grid-template-areas:
+      "principal principal"
+      "catering catering"
+      "clip1 clip2";
+  }
+  .ev-galeria-clips .ev-foto-principal,
+  .ev-galeria-clips .ev-foto-catering { aspect-ratio: 16 / 10; min-height: 0; }
   .ev-hack { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
   .ev-afiche { order: -1; }
+}
+
+@media (min-width: 1080px) {
+  .ev-galeria.ev-galeria-clips {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(9rem, 0.62fr) minmax(9rem, 0.62fr);
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+      "principal catering clip1 clip2"
+      "principal catering clip1 clip2";
+  }
+  .ev-galeria-clips .ev-foto-principal,
+  .ev-galeria-clips .ev-foto-catering { aspect-ratio: auto; }
+  .ev-galeria-clips .ev-recap { justify-self: stretch; width: auto; }
 }
 
 /* Oportunidades */

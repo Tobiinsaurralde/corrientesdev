@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@380;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20">
+  <link rel="stylesheet" href="styles.css?v=21">
   <script>document.documentElement.classList.add("js")</script>
   <link rel="icon" type="image/png" sizes="64x64" href="favicon-sombrero.png">
   <link rel="icon" type="image/png" sizes="180x180" href="favicon-mate-180.png">
@@ -122,25 +122,61 @@
         <p class="ev-bajada pieza revela">Encuentros, hackathons y experiencias que conectan a quienes construyen tecnología en Corrientes.</p>
       </header>
 
-      <article class="ev-destacado secuencia revela" aria-labelledby="ev-cursor">
-        <div class="ev-destacado-info">
-          <p class="ev-rotulo paso" style="--i: 0">Viernes 27 de noviembre · 18:00</p>
-          <h3 id="ev-cursor" class="paso" style="--i: 1">Cursor Meetup</h3>
-          <p class="ev-texto paso" style="--i: 2">Devs de la región muestran cómo trabajan con Cursor, y Grafana da una charla. Traé la notebook. La sede se anuncia antes.</p>
-          <div class="ev-acciones paso" style="--i: 3">
-            <a class="accion" href="https://luma.com/spacexai-wp9v">Anotate en Luma <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" /></svg></a>
-          </div>
-        </div>
-        <figure class="ev-destacado-visual paso" style="--i: 2">
-          <img src="apoyos/cursor.svg" width="512" height="512" alt="Cursor">
-        </figure>
-      </article>
-
       <div class="ev-archivo" aria-labelledby="anteriores-titulo" role="region">
         <header class="ev-archivo-cabeza pieza revela">
           <h3 id="anteriores-titulo">Eventos anteriores</h3>
           <p>Encuentros y actividades que la comunidad ya realizó.</p>
         </header>
+
+        <article class="ev-ficha ev-meetup secuencia revela" id="cursor" aria-labelledby="ev-cursor">
+          <header class="ev-ficha-cabeza paso" style="--i: 0">
+            <div class="ev-ficha-id">
+              <p class="ev-etiqueta">Meetup · Ya se hizo</p>
+              <h4 id="ev-cursor">Cursor Meetup</h4>
+              <p class="ev-fecha"><time datetime="2026-11-27">27 de noviembre</time></p>
+            </div>
+            <div class="ev-ficha-contexto">
+              <p class="ev-dato">Unas 110 personas en Polo IT Corrientes. La sala estuvo llena toda la noche.</p>
+              <p class="ev-texto">Nicole van der Hoeven, de Grafana Labs, dio la charla principal. Es la primera persona de afuera que charló en la comunidad. La comida fue de Tala Pizza, con el apoyo de Grafana Labs. El recap en video sale pronto en <a href="https://www.instagram.com/corrientesdev/">Instagram</a>.</p>
+            </div>
+          </header>
+          <div class="ev-galeria ev-galeria-clips paso" style="--i: 1">
+            <figure class="ev-foto ev-foto-principal">
+              <img src="fotos/cursor/sala.webp" width="1200" height="1600" alt="La sala llena de Polo IT Corrientes durante una charla del Cursor Meetup" loading="lazy">
+            </figure>
+            <figure class="ev-foto ev-foto-catering">
+              <img src="fotos/cursor/tala.webp" width="739" height="888" alt="Mesas de Tala Pizza al atardecer, en el Parque Tecnológico Corrientes" loading="lazy">
+            </figure>
+            <figure class="ev-recap recap ev-clip-1" data-recap>
+              <div class="recap-marco">
+                <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-charla.jpg" width="464" height="832" aria-label="Video de la charla en una notebook, con el público detrás, en Polo IT Corrientes">
+                  <source src="fotos/cursor/charla.mp4" type="video/mp4">
+                </video>
+                <button class="recap-play" type="button" data-etiqueta="Reproducir el video de la charla" aria-label="Reproducir el video de la charla, 0:05" hidden>
+                  <span class="recap-disco" aria-hidden="true"></span>
+                  <span class="recap-rotulo">Ver<span data-duracion>0:05</span></span>
+                </button>
+              </div>
+              <figcaption><span>La charla</span><span class="ev-duracion">0:05</span></figcaption>
+            </figure>
+            <figure class="ev-recap recap ev-clip-2" data-recap>
+              <div class="recap-marco">
+                <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-tala.jpg" width="464" height="832" aria-label="Video del catering de Tala Pizza al aire libre, en el Parque Tecnológico Corrientes">
+                  <source src="fotos/cursor/tala.mp4" type="video/mp4">
+                </video>
+                <button class="recap-play" type="button" data-etiqueta="Reproducir el video de Tala Pizza" aria-label="Reproducir el video de Tala Pizza, 0:18" hidden>
+                  <span class="recap-disco" aria-hidden="true"></span>
+                  <span class="recap-rotulo">Ver<span data-duracion>0:18</span></span>
+                </button>
+              </div>
+              <figcaption><span>Tala Pizza</span><span class="ev-duracion">0:18</span></figcaption>
+            </figure>
+          </div>
+          <div class="ev-ficha-pie paso" style="--i: 2">
+            <a class="accion" href="https://luma.com/spacexai-wp9v">Ver el evento en Luma <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" /></svg></a>
+            <a class="accion" href="eventos.html#cursor">Fotos y videos del encuentro <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10M8.5 4l4 4-4 4" /></svg></a>
+          </div>
+        </article>
 
         <article class="ev-ficha ev-hack secuencia revela" aria-labelledby="ev-nea">
           <div class="ev-hack-info paso" style="--i: 0">
@@ -349,6 +385,6 @@
       marcas.forEach((marca) => actual.observe(marca));
     }
   </script>
-  <script src="site.js?v=6"></script>
+  <script src="site.js?v=7"></script>
 </body>
 </html>

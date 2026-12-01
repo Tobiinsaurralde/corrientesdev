@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@380;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=21">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon-sombrero.png">
   <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -25,39 +25,34 @@
 
   <main class="pagina agenda-page" id="contenido">
 
-    <section class="proximo" id="proximo">
-      <div>
-        <p class="placa"><i class="punto"></i>Agenda</p>
-        <h1>27 de noviembre.</h1>
-        <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
-        <p class="cuando">Viernes, 18:00 a 21:30</p>
-        <h2>Cursor Meetup</h2>
-        <p class="org">Corrientes</p>
-        <p>Con Grafana Labs. Devs de acá muestran cómo trabajan con Cursor. Después, una charla sobre qué hace una app con IA cuando ya está en producción.</p>
-        <ul class="hechos">
-          <li><span>Cuándo</span>Viernes 27 de noviembre, 18:00 a 21:30</li>
-          <li><span>Dónde</span>Se anuncia antes del encuentro</li>
-          <li><span>Quién</span>Cursor y Grafana Labs</li>
-        </ul>
-        <p class="enlaces">
-          <a href="https://luma.com/spacexai-wp9v">Anotate en Luma</a>
-        </p>
+    <article class="pasado" id="cursor">
+      <p class="kicker">Ya se hizo · 27 de noviembre</p>
+      <h1>Cursor Meetup</h1>
+      <p>Polo IT Corrientes, en el Parque Tecnológico. Viernes 27 de noviembre, de 18:00 a 21:30. Unas 110 personas: la sala estuvo llena toda la noche. Nicole van der Hoeven, de Grafana Labs, dio la charla principal. Es la primera persona de afuera que charló en la comunidad. La comida fue de Tala Pizza, con el apoyo de Grafana Labs.</p>
+      <p>El recap en video sale pronto en <a href="https://www.instagram.com/corrientesdev/">Instagram</a>. <a href="https://luma.com/spacexai-wp9v">Ver el evento en Luma</a>.</p>
+      <div class="recuerdo recuerdo-clips">
+        <figure class="reel">
+          <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-charla.jpg" width="464" height="832" aria-label="Video de la charla en una notebook, con el público detrás, en Polo IT Corrientes">
+            <source src="fotos/cursor/charla.mp4" type="video/mp4">
+          </video>
+          <figcaption>La charla, 0:05.</figcaption>
+        </figure>
+        <figure class="reel">
+          <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-tala.jpg" width="464" height="832" aria-label="Video del catering de Tala Pizza al aire libre, en el Parque Tecnológico Corrientes">
+            <source src="fotos/cursor/tala.mp4" type="video/mp4">
+          </video>
+          <figcaption>Tala Pizza, 0:18.</figcaption>
+        </figure>
+        <div class="tira" data-tira>
+          <button class="flecha prev" type="button" aria-label="Fotos anteriores">&#8592;</button>
+          <ul class="galeria">
+            <li><img src="fotos/cursor/sala.webp" width="1200" height="1600" alt="La sala llena de Polo IT Corrientes durante una charla del Cursor Meetup"></li>
+            <li><img src="fotos/cursor/tala.webp" width="739" height="888" alt="Mesas de Tala Pizza al atardecer, en el Parque Tecnológico Corrientes"></li>
+          </ul>
+          <button class="flecha next" type="button" aria-label="Fotos siguientes">&#8594;</button>
+        </div>
       </div>
-      <aside class="ficha-evento">
-        <p class="cuando">Viernes 27 · 18:00</p>
-        <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
-        <h2>Cursor Meetup</h2>
-        <p class="org">Corrientes</p>
-        <p>Gratis, en persona, con Grafana.</p>
-        <ul class="hechos">
-          <li><span>Dónde</span>Se anuncia antes</li>
-          <li><span>Cuándo</span>27 de noviembre, 18:00 a 21:30</li>
-        </ul>
-        <p class="enlaces">
-          <a href="https://luma.com/spacexai-wp9v">luma.com/spacexai-wp9v</a>
-        </p>
-      </aside>
-    </section>
+    </article>
 
     <section class="agenda" id="sigue">
       <div class="cabeza">
@@ -88,7 +83,7 @@
       <header class="calendario-top">
         <div>
           <h2>Calendario de eventos</h2>
-          <p>Cursor Meetup, el viernes 27 de noviembre. Antes: NEA TECH, la hackathon de Superteam y el Grok Bot Meetup.</p>
+          <p>El Cursor Meetup ya se hizo el viernes 27 de noviembre, en Polo IT Corrientes. Antes: NEA TECH, la hackathon de Superteam y el Grok Bot Meetup.</p>
         </div>
         <a href="https://instagram.com/corrientesdev">Recibir novedades</a>
       </header>
@@ -100,13 +95,13 @@
       </nav>
       <div class="tarjetas">
         <article class="evento" data-tipo="meetup">
-          <div class="evento-tapa foto"><img src="apoyos/cursor.svg" alt="Cursor"></div>
+          <div class="evento-tapa foto"><img src="fotos/cursor/sala.webp" alt="La sala llena durante el Cursor Meetup, en Polo IT Corrientes"></div>
           <div class="evento-cuerpo">
             <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
-            <p class="evento-fecha">Viernes 27 de noviembre de 2026, 18:00</p>
+            <p class="evento-fecha">Viernes 27 de noviembre de 2026</p>
             <h3>Cursor Meetup</h3>
-            <p>Con Grafana Labs. Una noche para ver cómo programan con IA y para construir con Cursor. La sede se anuncia antes.</p>
-            <a class="btn ghost evento-mas" href="https://luma.com/spacexai-wp9v">Anotate en Luma</a>
+            <p>Polo IT Corrientes. Unas 110 personas. Charla de Nicole van der Hoeven, de Grafana Labs.</p>
+            <a class="btn ghost evento-mas" href="#cursor">Ver el encuentro</a>
           </div>
         </article>
         <article class="evento" data-tipo="conferencia">
@@ -189,7 +184,7 @@
       <p class="mapa"><a href="reglamento.html">Reglamento</a><a href="eventos.html">Eventos</a></p>
     </div>
   </footer>
-  <script src="site.js"></script>
+  <script src="site.js?v=7"></script>
   <script>
     (function () {
       var raiz = document.querySelector("[data-cuenta]");
