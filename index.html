@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@380;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=22">
   <script>document.documentElement.classList.add("js")</script>
   <link rel="icon" type="image/png" sizes="64x64" href="favicon-sombrero.png">
   <link rel="icon" type="image/png" sizes="180x180" href="favicon-mate-180.png">
@@ -140,36 +140,24 @@
               <p class="ev-texto">Nicole van der Hoeven, de Grafana Labs, dio la charla principal. Es la primera persona de afuera que charló en la comunidad. La comida fue de Tala Pizza, con el apoyo de Grafana Labs. El recap en video sale pronto en <a href="https://www.instagram.com/corrientesdev/">Instagram</a>.</p>
             </div>
           </header>
-          <div class="ev-galeria ev-galeria-clips paso" style="--i: 1">
-            <figure class="ev-foto ev-foto-principal">
-              <img src="fotos/cursor/sala.webp" width="1200" height="1600" alt="La sala llena del Parque Tecnológico durante una charla del Cursor Meetup" loading="lazy">
+          <div class="ev-galeria ev-galeria-cursor paso" style="--i: 1">
+            <figure class="ev-recap recap ev-video-principal" data-recap>
+              <div class="recap-marco">
+                <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-publico.jpg" width="480" height="480" aria-label="El público sentado en la sala del Parque Tecnológico durante el Cursor Meetup">
+                  <source src="fotos/cursor/publico.mp4" type="video/mp4">
+                </video>
+                <button class="recap-play" type="button" data-etiqueta="Reproducir el video de la sala" aria-label="Reproducir el video de la sala, 0:05" hidden>
+                  <span class="recap-disco" aria-hidden="true"></span>
+                  <span class="recap-rotulo">Ver el video<span data-duracion>0:05</span></span>
+                </button>
+              </div>
+              <figcaption><span>La sala</span><span class="ev-duracion">0:05</span></figcaption>
             </figure>
-            <figure class="ev-foto ev-foto-catering">
+            <figure class="ev-foto ev-foto-sala">
+              <img src="fotos/cursor/sala.webp" width="1200" height="1600" alt="Atilio presenta «Lo que no se observa, no se mejora», con el banner de Polo IT, en la sala del Parque Tecnológico" loading="lazy">
+            </figure>
+            <figure class="ev-foto ev-foto-tala">
               <img src="fotos/cursor/tala.webp" width="739" height="888" alt="Mesas de Tala Pizza al atardecer, en el Parque Tecnológico Corrientes" loading="lazy">
-            </figure>
-            <figure class="ev-recap recap ev-clip-1" data-recap>
-              <div class="recap-marco">
-                <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-charla.jpg" width="464" height="832" aria-label="Video de la charla en una notebook, con el público detrás, en la sala del Parque Tecnológico">
-                  <source src="fotos/cursor/charla.mp4" type="video/mp4">
-                </video>
-                <button class="recap-play" type="button" data-etiqueta="Reproducir el video de la charla" aria-label="Reproducir el video de la charla, 0:05" hidden>
-                  <span class="recap-disco" aria-hidden="true"></span>
-                  <span class="recap-rotulo">Ver<span data-duracion>0:05</span></span>
-                </button>
-              </div>
-              <figcaption><span>La charla</span><span class="ev-duracion">0:05</span></figcaption>
-            </figure>
-            <figure class="ev-recap recap ev-clip-2" data-recap>
-              <div class="recap-marco">
-                <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-tala.jpg" width="464" height="832" aria-label="Video del catering de Tala Pizza al aire libre, en el Parque Tecnológico Corrientes">
-                  <source src="fotos/cursor/tala.mp4" type="video/mp4">
-                </video>
-                <button class="recap-play" type="button" data-etiqueta="Reproducir el video de Tala Pizza" aria-label="Reproducir el video de Tala Pizza, 0:18" hidden>
-                  <span class="recap-disco" aria-hidden="true"></span>
-                  <span class="recap-rotulo">Ver<span data-duracion>0:18</span></span>
-                </button>
-              </div>
-              <figcaption><span>Tala Pizza</span><span class="ev-duracion">0:18</span></figcaption>
             </figure>
           </div>
           <div class="ev-ficha-pie paso" style="--i: 2">
