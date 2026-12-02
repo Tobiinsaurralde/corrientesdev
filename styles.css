@@ -2071,7 +2071,40 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   padding-top: 0.4rem;
   border-top: 1px solid var(--line);
 }
-.ev-ficha .ev-texto a { color: var(--sand); font-weight: 600; }
+.ev-ficha .ev-texto a,
+.ev-ficha .ev-relato a { color: var(--sand); font-weight: 600; }
+.ev-relato {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 68ch;
+  margin: 0 0 clamp(1.1rem, 2.4vw, 1.6rem);
+}
+.ev-ficha .ev-relato {
+  padding-bottom: clamp(1.1rem, 2.4vw, 1.5rem);
+  border-bottom: 1px solid var(--line);
+}
+.ev-relato p,
+.ev-relato li { margin: 0; }
+.ev-relato ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+.ev-relato li { position: relative; padding-left: 1rem; }
+.ev-relato li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--sand);
+}
+.agenda-page .ev-relato,
+.agenda-page .ev-relato li { color: #4e4b46; }
 
 /* Cursor Meetup: el video de la sala, grande, y las dos fotos al lado. */
 .ev-galeria-cursor {
