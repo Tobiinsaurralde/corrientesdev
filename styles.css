@@ -1955,7 +1955,7 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   border-top: 3px solid var(--crema);
 }
 .ev-cabeza + .ev-archivo { margin-top: clamp(1.5rem, 3vw, 2.4rem); }
-.ev-archivo-cabeza { display: grid; gap: 0.5rem; margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
+.ev-archivo-cabeza { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.5rem 1rem; align-items: center; margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
 .ev-archivo-cabeza h3 {
   margin: 0;
   font-size: clamp(2rem, 3.6vw, 3rem);
@@ -1964,6 +1964,49 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   letter-spacing: -0.035em;
 }
 .ev-archivo-cabeza p { margin: 0; max-width: 40ch; color: var(--muted); font-size: 1.05rem; }
+.ev-marca {
+  width: 5.4rem;
+  height: 5.4rem;
+  margin: 0;
+  padding: 0.35rem;
+  display: grid;
+  place-items: center;
+  background: #f6f0e4;
+  border-radius: 4px;
+}
+.ev-marca img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.calendario-top .ev-marca { flex: none; align-self: center; }
+
+.ev-portada {
+  grid-column: 1 / -1;
+  order: -2;
+  margin: 0;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  background: #e7e2d8;
+}
+.ev-meetup > .ev-portada {
+  margin: calc(-1 * clamp(1.25rem, 3.5vw, 2.6rem)) calc(-1 * clamp(1.25rem, 3.5vw, 2.6rem)) clamp(1.2rem, 2.5vw, 1.6rem);
+}
+.ev-portada img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+.ev-portada-grok img { object-position: center 24%; }
+.ev-portada-nea img { object-position: center 18%; }
+.ev-portada-super img { object-position: center 46%; }
+.tapa-cursor img { object-position: center 40%; }
+.tapa-grok img { object-position: center 24%; }
+.tapa-nea img { object-position: center 18%; }
+.tapa-super img { object-position: center 46%; }
 
 .ev-ficha {
   --text: #1a1914;
