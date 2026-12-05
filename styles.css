@@ -2155,7 +2155,7 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   aspect-ratio: 16 / 9;
 }
 .ev-foto-tala img { object-position: center 68%; }
-.ev-galeria-chica .ev-recap { width: min(100%, 11rem); }
+.ev-galeria-chica .ev-recap { width: min(100%, 11rem); padding-bottom: 0.55rem; }
 .ev-galeria-chica .recap-disco { width: 3.1rem; height: 3.1rem; }
 .ev-galeria-chica .recap-disco::before { border-left-width: 13px; border-top-width: 8px; border-bottom-width: 8px; }
 .ev-galeria-chica .recap-rotulo { font-size: 1.05rem; }
