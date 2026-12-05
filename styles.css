@@ -793,6 +793,35 @@ a.pista:hover { border-color: rgba(28, 27, 24, 0.28); }
   align-items: start;
   margin-top: 1.5rem;
 }
+.recuerdo-hero {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: start;
+}
+.recuerdo-hero .reel { max-width: none; }
+.recuerdo-hero .reel video { aspect-ratio: 1; object-fit: cover; }
+.fotos-par {
+  display: grid;
+  gap: 0.7rem;
+  min-width: 0;
+  min-height: 0;
+}
+.fotos-par figure {
+  margin: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 16px;
+}
+.fotos-par img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #e7e2d8;
+}
+.fotos-par figure:first-child img { object-position: center 42%; }
+.fotos-par figure:last-child img { object-position: center 68%; }
 .reel { margin: 0; }
 .reel video {
   display: block;
@@ -1247,6 +1276,10 @@ textarea { min-height: 120px; resize: vertical; }
   .buscar { position: static; transform: none; margin: 0.25rem 0.2rem 0.15rem; text-align: center; }
   .bar nav .sub { position: static; min-width: 0; border: 0; background: transparent; padding: 0 0 0.3rem 0.6rem; }
   .recuerdo { grid-template-columns: 1fr; }
+  .recuerdo.recuerdo-hero { grid-template-columns: 1fr; align-items: start; }
+  .recuerdo.recuerdo-hero .reel { max-width: none; }
+  .recuerdo-hero .fotos-par { grid-template-columns: 1fr 1fr; height: auto; }
+  .recuerdo-hero .fotos-par img { height: auto; aspect-ratio: 16 / 10; }
   .reel { max-width: 200px; }
   .hito { grid-template-columns: 1fr; }
   .hito .afiche { max-width: 320px; }
@@ -1256,6 +1289,7 @@ textarea { min-height: 120px; resize: vertical; }
   .tarjetas { grid-template-columns: 1fr 1fr; }
   .calendario-top, .proponer { flex-direction: column; align-items: flex-start; }
 }
+
 
 .agenda-page { max-width: 1120px; }
 .agenda-page h1 {
@@ -1434,6 +1468,7 @@ textarea { min-height: 120px; resize: vertical; }
 }
 .proponer p { margin: 0; color: var(--muted); }
 .pasado { margin-top: clamp(2.5rem, 6vw, 4rem); }
+.agenda-page > .pasado:first-child { margin-top: 0; }
 
 @media (max-width: 700px) {
   .tarjetas { grid-template-columns: 1fr; }
@@ -1919,7 +1954,8 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   padding-top: clamp(1.6rem, 3vw, 2.2rem);
   border-top: 3px solid var(--crema);
 }
-.ev-archivo-cabeza { display: grid; gap: 0.5rem; margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
+.ev-cabeza + .ev-archivo { margin-top: clamp(1.5rem, 3vw, 2.4rem); }
+.ev-archivo-cabeza { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.5rem 1rem; align-items: center; margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
 .ev-archivo-cabeza h3 {
   margin: 0;
   font-size: clamp(2rem, 3.6vw, 3rem);
@@ -1928,6 +1964,49 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   letter-spacing: -0.035em;
 }
 .ev-archivo-cabeza p { margin: 0; max-width: 40ch; color: var(--muted); font-size: 1.05rem; }
+.ev-marca {
+  width: 5.4rem;
+  height: 5.4rem;
+  margin: 0;
+  padding: 0.35rem;
+  display: grid;
+  place-items: center;
+  background: #f6f0e4;
+  border-radius: 4px;
+}
+.ev-marca img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.calendario-top .ev-marca { flex: none; align-self: center; }
+
+.ev-portada {
+  grid-column: 1 / -1;
+  order: -2;
+  margin: 0;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  background: #e7e2d8;
+}
+.ev-meetup > .ev-portada {
+  margin: calc(-1 * clamp(1.25rem, 3.5vw, 2.6rem)) calc(-1 * clamp(1.25rem, 3.5vw, 2.6rem)) clamp(1.2rem, 2.5vw, 1.6rem);
+}
+.ev-portada img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+.ev-portada-grok img { object-position: center 24%; }
+.ev-portada-nea img { object-position: center 18%; }
+.ev-portada-super img { object-position: center 46%; }
+.tapa-cursor img { object-position: center 40%; }
+.tapa-grok img { object-position: center 24%; }
+.tapa-nea img { object-position: center 18%; }
+.tapa-super img { object-position: center 46%; }
 
 .ev-ficha {
   --text: #1a1914;
@@ -2028,11 +2107,67 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
 
 .ev-ficha-pie {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.4rem;
   justify-content: flex-start;
   margin-top: clamp(1rem, 2vw, 1.4rem);
   padding-top: 0.4rem;
   border-top: 1px solid var(--line);
 }
+.ev-ficha .ev-texto a,
+.ev-ficha .ev-relato a { color: var(--sand); font-weight: 600; }
+.ev-relato {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 68ch;
+  margin: 0 0 clamp(1.1rem, 2.4vw, 1.6rem);
+}
+.ev-ficha .ev-relato {
+  padding-bottom: clamp(1.1rem, 2.4vw, 1.5rem);
+  border-bottom: 1px solid var(--line);
+}
+.ev-relato p,
+.ev-relato li { margin: 0; }
+.ev-relato ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+.ev-relato li { position: relative; padding-left: 1rem; }
+.ev-relato li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--sand);
+}
+.agenda-page .ev-relato,
+.agenda-page .ev-relato li { color: #4e4b46; }
+
+/* Cursor Meetup: el video de la sala, grande, y las dos fotos al lado. */
+.ev-galeria-cursor {
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "video video"
+    "sala tala";
+}
+.ev-galeria-cursor .ev-video-principal {
+  grid-area: video;
+  justify-self: stretch;
+  width: auto;
+  max-width: none;
+  margin: 0;
+}
+.ev-galeria-cursor .ev-foto-sala { grid-area: sala; aspect-ratio: 4 / 3; }
+.ev-galeria-cursor .ev-foto-tala { grid-area: tala; aspect-ratio: 4 / 3; }
+.ev-galeria-cursor .ev-foto-sala img { object-position: center 42%; }
+.ev-galeria-cursor .ev-foto-tala img { object-position: center 68%; }
+.ev-galeria-cursor .recap video { aspect-ratio: 1; height: auto; }
 
 /* Ficha del hackathon: el afiche sobre su propio paño */
 .ev-hack { display: grid; }
@@ -2182,9 +2317,19 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   .ev-foto-charla,
   .ev-foto-mesa { aspect-ratio: auto; }
   .ev-recap { justify-self: stretch; align-self: start; width: auto; margin: 0; }
+  .ev-galeria.ev-galeria-cursor {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+      "video sala"
+      "video tala";
+  }
+  .ev-galeria-cursor .ev-foto-sala,
+  .ev-galeria-cursor .ev-foto-tala { aspect-ratio: auto; min-height: 0; }
   .ev-hack { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
   .ev-afiche { order: -1; }
 }
+
 
 /* Oportunidades */
 

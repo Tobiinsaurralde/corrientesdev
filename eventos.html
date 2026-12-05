@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@380;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=24">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon-sombrero.png">
   <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -25,39 +25,38 @@
 
   <main class="pagina agenda-page" id="contenido">
 
-    <section class="proximo" id="proximo">
-      <div>
-        <p class="placa"><i class="punto"></i>Agenda</p>
-        <h1>27 de noviembre.</h1>
-        <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
-        <p class="cuando">Viernes, 18:00 a 21:30</p>
-        <h2>Cursor Meetup</h2>
-        <p class="org">Corrientes</p>
-        <p>Con Grafana Labs. Devs de acá muestran cómo trabajan con Cursor. Después, una charla sobre qué hace una app con IA cuando ya está en producción.</p>
-        <ul class="hechos">
-          <li><span>Cuándo</span>Viernes 27 de noviembre, 18:00 a 21:30</li>
-          <li><span>Dónde</span>Se anuncia antes del encuentro</li>
-          <li><span>Quién</span>Cursor y Grafana Labs</li>
+    <article class="pasado" id="cursor">
+      <p class="kicker">Ya se hizo · 27 de noviembre</p>
+      <h1>Cursor Meetup</h1>
+      <p>En la sala del Parque Tecnológico. Viernes 27 de noviembre, de 18:00 a 21:30. Unas 110 personas: la sala estuvo llena toda la noche. Fue la meetup de <a href="https://www.linkedin.com/company/grok-build/">Grok Build</a> y <a href="https://www.linkedin.com/company/grafana-labs/">Grafana Labs</a>, el segundo meetup del año.</p>
+      <div class="ev-relato">
+        <p>Pasaron a compartir:</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/martinjonesr/">Martin Jones</a> presentó su herramienta para trabajar con distintos modelos de IA.</li>
+          <li><a href="https://www.linkedin.com/in/atilio-ruveda-927899301/">Atilio Ruveda</a>, con «Lo que no se observa, no se mejora»: cómo instrumentaron CentralTicket con OpenTelemetry y Grafana Cloud.</li>
+          <li><a href="https://www.linkedin.com/in/alejandroandresjimenezperales/">Alejandro Andrés Jiménez Perales</a> y <a href="https://www.linkedin.com/in/victorsanchez89/">Victor Adolfo Sanchez</a>, con «Entrevistando a Grok Bot»: cómo Grok Bot coordina equipos de bots para automatizar trabajo real.</li>
         </ul>
-        <p class="enlaces">
-          <a href="https://luma.com/spacexai-wp9v">Anotate en Luma</a>
-        </p>
+        <p><a href="https://www.linkedin.com/in/nvanderhoeven/">Nicole van der Hoeven</a>, Senior Developer Advocate de Grafana Labs, se conectó desde Portugal con «El Caso Defiant Jazz: un murder mystery para detectives con IA». Fue la primera charla de una speaker del exterior.</p>
+        <p>En Corrientes hay talento. Lo que falta, muchas veces, es encuentro, continuidad y herramientas. Este evento fue un paso más en esa dirección. Seguimos.</p>
       </div>
-      <aside class="ficha-evento">
-        <p class="cuando">Viernes 27 · 18:00</p>
-        <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
-        <h2>Cursor Meetup</h2>
-        <p class="org">Corrientes</p>
-        <p>Gratis, en persona, con Grafana.</p>
-        <ul class="hechos">
-          <li><span>Dónde</span>Se anuncia antes</li>
-          <li><span>Cuándo</span>27 de noviembre, 18:00 a 21:30</li>
-        </ul>
-        <p class="enlaces">
-          <a href="https://luma.com/spacexai-wp9v">luma.com/spacexai-wp9v</a>
-        </p>
-      </aside>
-    </section>
+      <p><a href="https://luma.com/spacexai-wp9v">Ver el evento en Luma</a></p>
+      <div class="recuerdo recuerdo-hero">
+        <figure class="reel">
+          <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-publico.jpg" width="480" height="480" aria-label="El público sentado en la sala del Parque Tecnológico durante el Cursor Meetup">
+            <source src="fotos/cursor/publico.mp4" type="video/mp4">
+          </video>
+          <figcaption>La sala, 0:05.</figcaption>
+        </figure>
+        <div class="fotos-par">
+          <figure>
+            <img src="fotos/cursor/sala.webp" width="1200" height="1600" alt="Atilio presenta «Lo que no se observa, no se mejora», con el banner de Polo IT, en la sala del Parque Tecnológico">
+          </figure>
+          <figure>
+            <img src="fotos/cursor/tala.webp" width="739" height="888" alt="Mesas de Tala Pizza al atardecer, en el Parque Tecnológico Corrientes">
+          </figure>
+        </div>
+      </div>
+    </article>
 
     <section class="agenda" id="sigue">
       <div class="cabeza">
@@ -86,9 +85,12 @@
 
     <section class="calendario" id="calendario">
       <header class="calendario-top">
+        <figure class="ev-marca">
+          <img src="fotos/portadas/logo.webp" width="603" height="603" alt="Logo de corrientesdev: un perfil con sombrero tomando mate">
+        </figure>
         <div>
           <h2>Calendario de eventos</h2>
-          <p>Cursor Meetup, el viernes 27 de noviembre. Antes: NEA TECH, la hackathon de Superteam y el Grok Bot Meetup.</p>
+          <p>El Cursor Meetup ya se hizo el viernes 27 de noviembre, en la sala del Parque Tecnológico. Antes: NEA TECH, la hackathon de Superteam y el Grok Bot Meetup.</p>
         </div>
         <a href="https://instagram.com/corrientesdev">Recibir novedades</a>
       </header>
@@ -100,17 +102,17 @@
       </nav>
       <div class="tarjetas">
         <article class="evento" data-tipo="meetup">
-          <div class="evento-tapa foto"><img src="apoyos/cursor.svg" alt="Cursor"></div>
+          <div class="evento-tapa foto tapa-cursor"><img src="fotos/portadas/cursor.webp" width="739" height="1230" alt="Charla del Cursor Meetup en la sala del Parque Tecnológico, con la pantalla «Cursor: del editor a los agentes»"></div>
           <div class="evento-cuerpo">
             <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
-            <p class="evento-fecha">Viernes 27 de noviembre de 2026, 18:00</p>
+            <p class="evento-fecha">Viernes 27 de noviembre de 2026</p>
             <h3>Cursor Meetup</h3>
-            <p>Con Grafana Labs. Una noche para ver cómo programan con IA y para construir con Cursor. La sede se anuncia antes.</p>
-            <a class="btn ghost evento-mas" href="https://luma.com/spacexai-wp9v">Anotate en Luma</a>
+            <p>Sala del Parque Tecnológico. Unas 110 personas. Meetup de Grok Build y Grafana Labs.</p>
+            <a class="btn ghost evento-mas" href="#cursor">Ver el encuentro</a>
           </div>
         </article>
         <article class="evento" data-tipo="conferencia">
-          <div class="evento-tapa foto"><img src="apoyos/neatech-hero.webp" alt="Speakers de NEA TECH"></div>
+          <div class="evento-tapa foto tapa-nea"><img src="fotos/portadas/nea.webp" width="480" height="720" alt="Una persona con credencial sonríe al atardecer en NEA TECH"></div>
           <div class="evento-cuerpo">
             <p class="etiquetas"><span class="tag-conferencia">Conferencia</span><span class="tag-presencial">Presencial</span></p>
             <p class="evento-fecha">15, 16 y 17 de octubre de 2026</p>
@@ -120,7 +122,7 @@
           </div>
         </article>
         <article class="evento" data-tipo="hackaton">
-          <div class="evento-tapa foto"><img src="fotos/hackathon.jpg" alt="Afiche del Superteam Hackathon"></div>
+          <div class="evento-tapa foto tapa-super"><img src="fotos/portadas/superteam.webp" width="1342" height="1304" alt="Afiche del Superteam Argentina Hackathon, Road to Colosseum, 3 de octubre"></div>
           <div class="evento-cuerpo">
             <p class="etiquetas"><span class="tag-virtual">Virtual</span><span class="tag-presencial">Presencial</span></p>
             <p class="evento-fecha">30 de septiembre al 2 de octubre de 2026</p>
@@ -130,7 +132,7 @@
           </div>
         </article>
         <article class="evento" data-tipo="meetup">
-          <div class="evento-tapa foto"><img src="fotos/meetup/grupo.jpg" alt="Foto grupal del primer encuentro"></div>
+          <div class="evento-tapa foto tapa-grok"><img src="fotos/portadas/grok.webp" width="896" height="1096" alt="Una persona con micrófono presenta de pie en el Grok Bot Meetup"></div>
           <div class="evento-cuerpo">
             <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
             <p class="evento-fecha">16 de septiembre de 2026</p>
@@ -189,7 +191,7 @@
       <p class="mapa"><a href="reglamento.html">Reglamento</a><a href="eventos.html">Eventos</a></p>
     </div>
   </footer>
-  <script src="site.js"></script>
+  <script src="site.js?v=7"></script>
   <script>
     (function () {
       var raiz = document.querySelector("[data-cuenta]");

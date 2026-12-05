@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@380;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20">
+  <link rel="stylesheet" href="styles.css?v=24">
   <script>document.documentElement.classList.add("js")</script>
   <link rel="icon" type="image/png" sizes="64x64" href="favicon-sombrero.png">
   <link rel="icon" type="image/png" sizes="180x180" href="favicon-mate-180.png">
@@ -54,7 +54,7 @@
         <div class="cinta-pista">
           <ul>
             <li><img src="apoyos/superteam-arg.jpg" alt="Superteam Argentina" loading="lazy"><span>Superteam ARG</span></li>
-            <li><img src="apoyos/cursor.svg" alt="Cursor" loading="lazy"><span>Cursor</span></li>
+            <li><img src="apoyos/cursor.svg" alt="Grok Build" loading="lazy"><span>Grok Build</span></li>
             <li><img src="apoyos/grafana.svg" alt="Grafana" loading="lazy"><span>Grafana</span></li>
             <li><img src="apoyos/spacex.svg?v=3" alt="SpaceX IA" loading="lazy"><span>SpaceX IA</span></li>
             <li><img src="apoyos/bitget-wallet.svg?v=1" alt="Bitget Wallet" loading="lazy"><span>Bitget Wallet</span></li>
@@ -63,7 +63,7 @@
           </ul>
           <ul aria-hidden="true">
             <li><img src="apoyos/superteam-arg.jpg" alt="" loading="lazy"><span>Superteam ARG</span></li>
-            <li><img src="apoyos/cursor.svg" alt="" loading="lazy"><span>Cursor</span></li>
+            <li><img src="apoyos/cursor.svg" alt="" loading="lazy"><span>Grok Build</span></li>
             <li><img src="apoyos/grafana.svg" alt="" loading="lazy"><span>Grafana</span></li>
             <li><img src="apoyos/spacex.svg?v=3" alt="" loading="lazy"><span>SpaceX IA</span></li>
             <li><img src="apoyos/bitget-wallet.svg?v=1" alt="" loading="lazy"><span>Bitget Wallet</span></li>
@@ -122,40 +122,72 @@
         <p class="ev-bajada pieza revela">Encuentros, hackathons y experiencias que conectan a quienes construyen tecnología en Corrientes.</p>
       </header>
 
-      <article class="ev-destacado secuencia revela" aria-labelledby="ev-cursor">
-        <div class="ev-destacado-info">
-          <p class="ev-rotulo paso" style="--i: 0">Viernes 27 de noviembre · 18:00</p>
-          <h3 id="ev-cursor" class="paso" style="--i: 1">Cursor Meetup</h3>
-          <p class="ev-texto paso" style="--i: 2">Devs de la región muestran cómo trabajan con Cursor, y Grafana da una charla. Traé la notebook. La sede se anuncia antes.</p>
-          <div class="ev-acciones paso" style="--i: 3">
-            <a class="accion" href="https://luma.com/spacexai-wp9v">Anotate en Luma <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" /></svg></a>
-          </div>
-        </div>
-        <figure class="ev-destacado-visual paso" style="--i: 2">
-          <img src="apoyos/cursor.svg" width="512" height="512" alt="Cursor">
-        </figure>
-      </article>
-
       <div class="ev-archivo" aria-labelledby="anteriores-titulo" role="region">
         <header class="ev-archivo-cabeza pieza revela">
-          <h3 id="anteriores-titulo">Eventos anteriores</h3>
-          <p>Encuentros y actividades que la comunidad ya realizó.</p>
+          <figure class="ev-marca">
+            <img src="fotos/portadas/logo.webp" width="603" height="603" alt="Logo de corrientesdev: un perfil con sombrero tomando mate">
+          </figure>
+          <div>
+            <h3 id="anteriores-titulo">Eventos anteriores</h3>
+            <p>Encuentros y actividades que la comunidad ya realizó.</p>
+          </div>
         </header>
 
-        <article class="ev-ficha ev-hack secuencia revela" aria-labelledby="ev-nea">
-          <div class="ev-hack-info paso" style="--i: 0">
-            <p class="ev-etiqueta">Evento realizado</p>
-            <h4 id="ev-nea">NEA TECH</h4>
-            <p class="ev-fecha"><time datetime="2026-10-15">15 al 17 de octubre</time></p>
-            <p class="ev-texto">Tres días de charlas, talleres y ronda de negocios en el MACC, 4.º y 5.º piso.</p>
-            <a class="accion" href="https://neatech.com.ar/">Sitio del evento <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" /></svg></a>
-          </div>
-          <figure class="ev-afiche paso" style="--i: 1">
-            <img src="apoyos/neatech-hero.webp" width="900" height="1060" alt="Speakers de NEA TECH: Santiago Siri, Rafael Costa (Ragaco), Nicolás Fernández Miranda y Andrés Lizewski" loading="lazy">
+        <article class="ev-ficha ev-meetup secuencia revela" id="cursor" aria-labelledby="ev-cursor">
+          <figure class="ev-portada">
+            <img src="fotos/portadas/cursor.webp" width="739" height="1230" alt="Charla del Cursor Meetup en la sala del Parque Tecnológico, con la pantalla «Cursor: del editor a los agentes»" loading="lazy">
           </figure>
+          <header class="ev-ficha-cabeza paso" style="--i: 0">
+            <div class="ev-ficha-id">
+              <p class="ev-etiqueta">Meetup · Ya se hizo</p>
+              <h4 id="ev-cursor">Cursor Meetup</h4>
+              <p class="ev-fecha"><time datetime="2026-11-27">27 de noviembre</time></p>
+            </div>
+            <div class="ev-ficha-contexto">
+              <p class="ev-dato">Unas 110 personas en la sala del Parque Tecnológico. Estuvo llena toda la noche.</p>
+              <p class="ev-texto">El viernes 27 de noviembre fue la meetup de <a href="https://www.linkedin.com/company/grok-build/">Grok Build</a> y <a href="https://www.linkedin.com/company/grafana-labs/">Grafana Labs</a>, el segundo meetup del año.</p>
+            </div>
+          </header>
+          <div class="ev-relato paso" style="--i: 1">
+            <p>Pasaron a compartir:</p>
+            <ul>
+              <li><a href="https://www.linkedin.com/in/martinjonesr/">Martin Jones</a> presentó su herramienta para trabajar con distintos modelos de IA.</li>
+              <li><a href="https://www.linkedin.com/in/atilio-ruveda-927899301/">Atilio Ruveda</a>, con «Lo que no se observa, no se mejora»: cómo instrumentaron CentralTicket con OpenTelemetry y Grafana Cloud.</li>
+              <li><a href="https://www.linkedin.com/in/alejandroandresjimenezperales/">Alejandro Andrés Jiménez Perales</a> y <a href="https://www.linkedin.com/in/victorsanchez89/">Victor Adolfo Sanchez</a>, con «Entrevistando a Grok Bot»: cómo Grok Bot coordina equipos de bots para automatizar trabajo real.</li>
+            </ul>
+            <p><a href="https://www.linkedin.com/in/nvanderhoeven/">Nicole van der Hoeven</a>, Senior Developer Advocate de Grafana Labs, se conectó desde Portugal con «El Caso Defiant Jazz: un murder mystery para detectives con IA». Fue la primera charla de una speaker del exterior.</p>
+            <p>En Corrientes hay talento. Lo que falta, muchas veces, es encuentro, continuidad y herramientas. Este evento fue un paso más en esa dirección. Seguimos.</p>
+          </div>
+          <div class="ev-galeria ev-galeria-cursor paso" style="--i: 2">
+            <figure class="ev-recap recap ev-video-principal" data-recap>
+              <div class="recap-marco">
+                <video controls playsinline muted preload="metadata" poster="fotos/cursor/poster-publico.jpg" width="480" height="480" aria-label="El público sentado en la sala del Parque Tecnológico durante el Cursor Meetup">
+                  <source src="fotos/cursor/publico.mp4" type="video/mp4">
+                </video>
+                <button class="recap-play" type="button" data-etiqueta="Reproducir el video de la sala" aria-label="Reproducir el video de la sala, 0:05" hidden>
+                  <span class="recap-disco" aria-hidden="true"></span>
+                  <span class="recap-rotulo">Ver el video<span data-duracion>0:05</span></span>
+                </button>
+              </div>
+              <figcaption><span>La sala</span><span class="ev-duracion">0:05</span></figcaption>
+            </figure>
+            <figure class="ev-foto ev-foto-sala">
+              <img src="fotos/cursor/sala.webp" width="1200" height="1600" alt="Atilio presenta «Lo que no se observa, no se mejora», con el banner de Polo IT, en la sala del Parque Tecnológico" loading="lazy">
+            </figure>
+            <figure class="ev-foto ev-foto-tala">
+              <img src="fotos/cursor/tala.webp" width="739" height="888" alt="Mesas de Tala Pizza al atardecer, en el Parque Tecnológico Corrientes" loading="lazy">
+            </figure>
+          </div>
+          <div class="ev-ficha-pie paso" style="--i: 3">
+            <a class="accion" href="https://luma.com/spacexai-wp9v">Ver el evento en Luma <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" /></svg></a>
+            <a class="accion" href="eventos.html#cursor">Fotos y videos del encuentro <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10M8.5 4l4 4-4 4" /></svg></a>
+          </div>
         </article>
 
         <article class="ev-ficha ev-meetup secuencia revela" id="anteriores" aria-labelledby="ev-meetup">
+          <figure class="ev-portada ev-portada-grok">
+            <img src="fotos/portadas/grok.webp" width="896" height="1096" alt="Una persona con micrófono presenta de pie en el Grok Bot Meetup" loading="lazy">
+          </figure>
           <header class="ev-ficha-cabeza paso" style="--i: 0">
             <div class="ev-ficha-id">
               <p class="ev-etiqueta">Meetup · Evento realizado</p>
@@ -195,7 +227,26 @@
           </div>
         </article>
 
+        <article class="ev-ficha ev-hack secuencia revela" aria-labelledby="ev-nea">
+          <figure class="ev-portada ev-portada-nea">
+            <img src="fotos/portadas/nea.webp" width="480" height="720" alt="Una persona con credencial sonríe al atardecer en NEA TECH" loading="lazy">
+          </figure>
+          <div class="ev-hack-info paso" style="--i: 0">
+            <p class="ev-etiqueta">Evento realizado</p>
+            <h4 id="ev-nea">NEA TECH</h4>
+            <p class="ev-fecha"><time datetime="2026-10-15">15 al 17 de octubre</time></p>
+            <p class="ev-texto">Tres días de charlas, talleres y ronda de negocios en el MACC, 4.º y 5.º piso.</p>
+            <a class="accion" href="https://neatech.com.ar/">Sitio del evento <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" /></svg></a>
+          </div>
+          <figure class="ev-afiche paso" style="--i: 1">
+            <img src="apoyos/neatech-hero.webp" width="900" height="1060" alt="Speakers de NEA TECH: Santiago Siri, Rafael Costa (Ragaco), Nicolás Fernández Miranda y Andrés Lizewski" loading="lazy">
+          </figure>
+        </article>
+
         <article class="ev-ficha ev-hack secuencia revela" aria-labelledby="ev-hackathon">
+          <figure class="ev-portada ev-portada-super">
+            <img src="fotos/portadas/superteam.webp" width="1342" height="1304" alt="Afiche del Superteam Argentina Hackathon, Road to Colosseum, 3 de octubre" loading="lazy">
+          </figure>
           <div class="ev-hack-info paso" style="--i: 0">
             <p class="ev-etiqueta">Hackathon</p>
             <h4 id="ev-hackathon">Superteam Argentina Hackathon</h4>
@@ -349,6 +400,6 @@
       marcas.forEach((marca) => actual.observe(marca));
     }
   </script>
-  <script src="site.js?v=6"></script>
+  <script src="site.js?v=7"></script>
 </body>
 </html>
