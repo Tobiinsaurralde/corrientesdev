@@ -2003,7 +2003,6 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
 .ev-portada-grok img { object-position: center 24%; }
 .ev-portada-nea img { object-position: center 18%; }
 .ev-portada-super img { object-position: center 46%; }
-.tapa-cursor img { object-position: center 40%; }
 .tapa-grok img { object-position: center 24%; }
 .tapa-nea img { object-position: center 18%; }
 .tapa-super img { object-position: center 46%; }
