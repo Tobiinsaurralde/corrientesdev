@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@380;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=25">
+  <link rel="stylesheet" href="styles.css?v=26">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon-sombrero.png">
   <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -25,10 +25,40 @@
 
   <main class="pagina agenda-page" id="contenido">
 
+    <article class="pasado" id="anteriores">
+      <p class="kicker">16 de septiembre</p>
+      <h3>Grok Bot Meetup</h3>
+      <p>Parque Tecnológico. 127 personas. Dos startups de acá presentaron.</p>
+      <p><a href="https://luma.com/09s1qk2i">Ver evento</a></p>
+      <div class="recuerdo">
+        <figure class="reel">
+          <video controls playsinline preload="metadata" poster="fotos/meetup/poster.jpg" width="720" height="1280">
+            <source src="fotos/meetup/recap.mp4" type="video/mp4">
+          </video>
+          <figcaption>Recap del encuentro.</figcaption>
+        </figure>
+        <div class="tira" data-tira>
+          <button class="flecha prev" type="button" aria-label="Fotos anteriores">&#8592;</button>
+          <ul class="galeria">
+            <li><img src="fotos/meetup/grupo.jpg" width="1200" height="1600" alt="Foto grupal al cierre del meetup, en el Parque Tecnológico"></li>
+            <li><img src="fotos/meetup/sala.jpg" width="1200" height="1600" alt="La sala llena, vista desde atrás"></li>
+            <li><img src="fotos/meetup/publico.jpg" width="1200" height="1600" alt="El público, de frente"></li>
+            <li><img src="fotos/meetup/charla.jpg" width="1200" height="1600" alt="Una charla de pie, con micrófono"></li>
+            <li><img src="fotos/meetup/mesa.jpg" width="1200" height="1600" alt="Quienes presentaron, sentados en la mesa"></li>
+            <li><img src="fotos/meetup/panel.jpg" width="1200" height="1600" alt="Tres personas de pie frente a la sala"></li>
+            <li><img src="fotos/meetup/cerca.jpg" width="1200" height="1600" alt="El público, más de cerca"></li>
+            <li><img src="fotos/meetup/pizza.jpg" width="1200" height="1600" alt="Pizza al final de la noche"></li>
+          </ul>
+          <button class="flecha next" type="button" aria-label="Fotos siguientes">&#8594;</button>
+        </div>
+      </div>
+    </article>
+
+
     <article class="pasado" id="cursor">
       <p class="kicker">Ya se hizo · 27 de noviembre</p>
       <h1>Cursor Meetup</h1>
-      <p>En la sala del Parque Tecnológico. Viernes 27 de noviembre, de 18:00 a 21:30. Unas 110 personas: la sala estuvo llena toda la noche. Fue la meetup de <a href="https://www.linkedin.com/company/grok-build/">Grok Build</a> y <a href="https://www.linkedin.com/company/grafana-labs/">Grafana Labs</a>, el segundo meetup del año.</p>
+      <p>En la sala del Parque Tecnológico. Viernes 27 de noviembre, de 18:00 a 21:30. Unas 100 personas: la sala estuvo llena toda la noche. Fue la meetup de <a href="https://www.linkedin.com/company/grok-build/">Grok Build</a> y <a href="https://www.linkedin.com/company/grafana-labs/">Grafana Labs</a>, el segundo meetup del año.</p>
       <p><a href="https://luma.com/spacexai-wp9v">Ver el evento en Luma</a></p>
       <div class="recuerdo">
         <figure class="reel">
@@ -92,12 +122,22 @@
       </nav>
       <div class="tarjetas">
         <article class="evento" data-tipo="meetup">
+          <div class="evento-tapa foto"><img src="fotos/meetup/grupo.jpg" alt="Foto grupal del primer encuentro"></div>
+          <div class="evento-cuerpo">
+            <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
+            <p class="evento-fecha">16 de septiembre de 2026</p>
+            <h3>Grok Bot Meetup</h3>
+            <p>Parque Tecnológico. 127 personas. Dos startups de acá presentaron.</p>
+            <a class="btn ghost evento-mas" href="#anteriores">Ver evento</a>
+          </div>
+        </article>
+        <article class="evento" data-tipo="meetup">
           <div class="evento-tapa foto"><img src="fotos/cursor/sala.webp" width="1200" height="1600" alt="La sala llena del Parque Tecnológico durante una charla del Cursor Meetup"></div>
           <div class="evento-cuerpo">
             <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
             <p class="evento-fecha">Viernes 27 de noviembre de 2026</p>
             <h3>Cursor Meetup</h3>
-            <p>Sala del Parque Tecnológico. Unas 110 personas. Meetup de Grok Build y Grafana Labs.</p>
+            <p>Sala del Parque Tecnológico. Unas 100 personas. Meetup de Grok Build y Grafana Labs.</p>
             <a class="btn ghost evento-mas" href="#cursor">Ver el encuentro</a>
           </div>
         </article>
@@ -121,16 +161,6 @@
             <a class="btn ghost evento-mas" href="https://luma.com/850bjf25">Ver evento</a>
           </div>
         </article>
-        <article class="evento" data-tipo="meetup">
-          <div class="evento-tapa foto"><img src="fotos/meetup/grupo.jpg" alt="Foto grupal del primer encuentro"></div>
-          <div class="evento-cuerpo">
-            <p class="etiquetas"><span class="tag-meetup">Meetup</span><span class="tag-presencial">Presencial</span></p>
-            <p class="evento-fecha">16 de septiembre de 2026</p>
-            <h3>Grok Bot Meetup</h3>
-            <p>Parque Tecnológico. 127 personas. Dos startups de acá presentaron.</p>
-            <a class="btn ghost evento-mas" href="#anteriores">Ver evento</a>
-          </div>
-        </article>
       </div>
       <p class="calendario-vacio" hidden>No hay eventos de este tipo.</p>
     </section>
@@ -142,35 +172,6 @@
       </div>
       <a class="btn" href="mailto:tinsaurralde17@gmail.com?subject=Propuesta%20de%20evento%20para%20corrientes.dev">Escribir propuesta</a>
     </section>
-
-    <article class="pasado" id="anteriores">
-      <p class="kicker">16 de septiembre</p>
-      <h3>Grok Bot Meetup</h3>
-      <p>Parque Tecnológico. 127 personas. Dos startups de acá presentaron.</p>
-      <p><a href="https://luma.com/09s1qk2i">Ver evento</a></p>
-      <div class="recuerdo">
-        <figure class="reel">
-          <video controls playsinline preload="metadata" poster="fotos/meetup/poster.jpg" width="720" height="1280">
-            <source src="fotos/meetup/recap.mp4" type="video/mp4">
-          </video>
-          <figcaption>Recap del encuentro.</figcaption>
-        </figure>
-        <div class="tira" data-tira>
-          <button class="flecha prev" type="button" aria-label="Fotos anteriores">&#8592;</button>
-          <ul class="galeria">
-            <li><img src="fotos/meetup/grupo.jpg" width="1200" height="1600" alt="Foto grupal al cierre del meetup, en el Parque Tecnológico"></li>
-            <li><img src="fotos/meetup/sala.jpg" width="1200" height="1600" alt="La sala llena, vista desde atrás"></li>
-            <li><img src="fotos/meetup/publico.jpg" width="1200" height="1600" alt="El público, de frente"></li>
-            <li><img src="fotos/meetup/charla.jpg" width="1200" height="1600" alt="Una charla de pie, con micrófono"></li>
-            <li><img src="fotos/meetup/mesa.jpg" width="1200" height="1600" alt="Quienes presentaron, sentados en la mesa"></li>
-            <li><img src="fotos/meetup/panel.jpg" width="1200" height="1600" alt="Tres personas de pie frente a la sala"></li>
-            <li><img src="fotos/meetup/cerca.jpg" width="1200" height="1600" alt="El público, más de cerca"></li>
-            <li><img src="fotos/meetup/pizza.jpg" width="1200" height="1600" alt="Pizza al final de la noche"></li>
-          </ul>
-          <button class="flecha next" type="button" aria-label="Fotos siguientes">&#8594;</button>
-        </div>
-      </div>
-    </article>
 
   </main>
 
