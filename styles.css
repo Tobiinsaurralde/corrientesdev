@@ -2148,25 +2148,13 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
 .agenda-page .ev-relato,
 .agenda-page .ev-relato li { color: #4e4b46; }
 
-/* Cursor Meetup: el video de la sala, grande, y las dos fotos al lado. */
-.ev-galeria-cursor {
-  grid-template-columns: 1fr 1fr;
-  grid-template-areas:
-    "video video"
-    "sala tala";
+.ev-foto-sala img { object-position: center 42%; }
+.ev-foto-tala {
+  grid-row: charla;
+  grid-column: charla-start / mesa-end;
+  aspect-ratio: 16 / 9;
 }
-.ev-galeria-cursor .ev-video-principal {
-  grid-area: video;
-  justify-self: stretch;
-  width: auto;
-  max-width: none;
-  margin: 0;
-}
-.ev-galeria-cursor .ev-foto-sala { grid-area: sala; aspect-ratio: 4 / 3; }
-.ev-galeria-cursor .ev-foto-tala { grid-area: tala; aspect-ratio: 4 / 3; }
-.ev-galeria-cursor .ev-foto-sala img { object-position: center 42%; }
-.ev-galeria-cursor .ev-foto-tala img { object-position: center 68%; }
-.ev-galeria-cursor .recap video { aspect-ratio: 1; height: auto; }
+.ev-foto-tala img { object-position: center 68%; }
 
 /* Ficha del hackathon: el afiche sobre su propio paño */
 .ev-hack { display: grid; }
@@ -2316,15 +2304,11 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
   .ev-foto-charla,
   .ev-foto-mesa { aspect-ratio: auto; }
   .ev-recap { justify-self: stretch; align-self: start; width: auto; margin: 0; }
-  .ev-galeria.ev-galeria-cursor {
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-    grid-template-rows: 1fr 1fr;
-    grid-template-areas:
-      "video sala"
-      "video tala";
+  .ev-foto-tala {
+    grid-row: charla-start / mesa-end;
+    grid-column: charla;
+    aspect-ratio: auto;
   }
-  .ev-galeria-cursor .ev-foto-sala,
-  .ev-galeria-cursor .ev-foto-tala { aspect-ratio: auto; min-height: 0; }
   .ev-hack { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
   .ev-afiche { order: -1; }
 }
