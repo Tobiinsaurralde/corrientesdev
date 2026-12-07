@@ -2158,7 +2158,6 @@ h2.revela + .revela.pieza { transition-delay: 0.14s; }
 .ev-galeria-chica .ev-recap { width: min(100%, 11rem); padding-bottom: 0.55rem; }
 .ev-galeria-chica .recap-disco { width: 3.1rem; height: 3.1rem; }
 .ev-galeria-chica .recap-disco::before { border-left-width: 13px; border-top-width: 8px; border-bottom-width: 8px; }
-.ev-galeria-chica .recap-rotulo { font-size: 1.05rem; }
 
 /* Ficha del hackathon: el afiche sobre su propio paño */
 .ev-hack { display: grid; }
